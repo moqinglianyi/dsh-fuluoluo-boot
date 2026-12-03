@@ -1,0 +1,3 @@
+- insert:
+    - id: phrolova-startup
+      name: '@local/phrolova-startup'

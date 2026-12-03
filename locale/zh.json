@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "弗洛洛启动动画",
+    "description": "把弗洛洛开场动画注入 DSH 启动页，覆盖默认加载画面：窗口内播视频、标题与字幕；Enter / Esc / 点击跳过，左下角跳过、右下角静音。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Phrolova startup animation",
+    "description": "Injects the Phrolova intro into the DSH boot page so it covers the default loading screen: in-window video, title and subtitles; Enter / Escape / click to skip, skip at bottom-left and mute at bottom-right.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,33 @@
+{
+    "name":  "@local/phrolova-startup",
+    "version":  "1.1.0",
+    "private":  true,
+    "type":  "module",
+    "description":  "弗洛洛启动动画：注入 DSH 启动页，覆盖默认加载画面，播放开场视频、标题与字幕，Enter/Esc/点击跳过，右下角静音。",
+    "main":  "lib/host-v2.js",
+    "exports":  {
+                    ".":  "./lib/host-v2.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg",
+                    "./package.json":  "./package.json"
+                },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "license":  "CC-BY-NC-SA-4.0",
+    "peerDependencies":  {
+                             "@deepseek-ai/cordis":  "^4.0.1"
+                         },
+    "files":  [
+                  "lib/host-v2.js",
+                  "assets",
+                  "cordis.patch.yml",
+                  "locale",
+                  "docs",
+                  "icon.svg",
+                  "README.md"
+              ],
+    "icon":  "icon.svg"
+}

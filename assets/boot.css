@@ -1,0 +1,26 @@
+@font-face{font-family:"PhrolovaScript";src:url("/plugins/phrolova-startup/font") format("truetype");font-display:swap}
+#phrolova-boot.ph-spl{position:fixed;inset:0;z-index:2147483600;background:#050307;overflow:hidden;isolation:isolate;font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;transition:opacity .9s ease}
+#phrolova-boot.ph-spl.ph-out{opacity:0;pointer-events:none}
+.ph-bg{position:absolute;inset:0;z-index:1;background:#050307;overflow:hidden;transition:opacity .6s ease}
+.ph-bg img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.9) contrast(1.08) saturate(1.06)}
+.ph-video{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:cover;background:#000;opacity:0;transition:opacity .6s ease}
+#phrolova-boot.ph-video-on .ph-video{opacity:1}
+#phrolova-boot.ph-video-on .ph-bg{opacity:0}
+.ph-vignette{position:absolute;inset:0;z-index:5;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 42%,rgba(0,0,0,.42) 78%,rgba(0,0,0,.7) 100%)}
+.ph-logo{position:absolute;z-index:18;left:5vw;top:50%;width:min(56vw,780px);opacity:0;transform:translateY(-50%) translateX(-40px);transition:opacity .8s ease,transform .9s cubic-bezier(.16,.8,.24,1);pointer-events:none}
+.ph-logo.ph-on{opacity:1;transform:translateY(-50%) translateX(0)}
+.ph-brand span{display:inline-block;font-family:"PhrolovaScript","Great Vibes",cursive;font-size:clamp(84px,9.5vw,168px);line-height:.92;letter-spacing:.002em;padding-bottom:.05em;background:linear-gradient(104deg,#ffffff 0%,#fff2f5 15%,#ffc2ce 34%,#ff5a76 56%,#ff2048 76%,#b31234 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:brightness(1.12) contrast(1.06) drop-shadow(0 0 30px rgba(255,55,92,.58))}
+.ph-quote{margin-top:14px;max-width:100%;font-family:"STKaiti","KaiTi","Kaiti SC",serif;font-size:clamp(17px,1.45vw,23px);line-height:1.8;letter-spacing:.04em;color:#ffe7ec;text-shadow:0 0 14px rgba(255,75,110,.7),0 0 30px rgba(255,35,75,.35)}
+.ph-quote b{display:block;width:34px;height:2px;margin-bottom:8px;background:linear-gradient(90deg,#ff4f6e,#ffc2ce);box-shadow:0 0 12px rgba(255,60,95,.9)}
+.ph-q1,.ph-q2{display:block;white-space:nowrap}
+.ph-caret{display:inline-block;width:7px;height:1.05em;margin-left:3px;background:#ff6f88;vertical-align:-.12em;box-shadow:0 0 12px rgba(255,80,110,.9);animation:ph-blink .9s steps(1) infinite}
+.ph-sub{position:absolute;z-index:20;left:50%;bottom:9vh;transform:translateX(-50%);display:flex;align-items:center;gap:14px;max-width:86vw;padding:14px 22px;opacity:0;transition:opacity .45s ease;background:linear-gradient(90deg,rgba(6,4,8,.42),rgba(18,6,12,.72),rgba(6,4,8,.42));border:1px solid rgba(217,74,95,.28);border-radius:7px;box-shadow:0 0 36px rgba(0,0,0,.5)}
+.ph-sub.ph-on{opacity:1}
+.ph-sub i{display:block;width:5px;height:26px;flex:0 0 auto;background:linear-gradient(to bottom,#ffd7de,#ff607a,#8f1830);box-shadow:0 0 16px rgba(255,90,118,.8)}
+.ph-subtext{font-family:"STXingkai","华文行楷","KaiTi","STKaiti",serif;font-size:clamp(18px,1.9vw,30px);font-weight:400;letter-spacing:.05em;color:#fff3f5;text-shadow:0 0 14px rgba(255,110,135,.95),0 0 36px rgba(255,45,80,.5);white-space:nowrap}
+.ph-skip{position:absolute;z-index:30;left:28px;bottom:24px;font:12px/1 Consolas,"Courier New",monospace;letter-spacing:.12em;color:rgba(255,220,226,.75);background:rgba(6,4,7,.45);border:1px solid rgba(217,74,95,.35);border-radius:6px;padding:9px 13px;cursor:pointer}
+.ph-skip:hover{background:rgba(38,10,18,.8)}
+.ph-mute{position:absolute;z-index:30;right:28px;bottom:24px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(217,74,95,.42);background:rgba(6,4,7,.5);color:#ffd7de;font-size:17px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ph-mute:hover{background:rgba(38,10,18,.8)}
+@keyframes ph-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (max-width:900px){.ph-sub{bottom:7vh;padding:10px 14px;gap:9px}.ph-subtext{font-size:13px;white-space:normal}.ph-logo{left:7vw;width:78vw}.ph-brand span{font-size:15vw}.ph-skip{left:16px;bottom:16px;font-size:11px}.ph-mute{right:16px;bottom:16px;width:34px;height:34px;font-size:15px}}
